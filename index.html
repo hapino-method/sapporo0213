@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI×声で2027年 するっと夢を叶える♡｜2月13日（土）札幌・旧永山邸｜ハピ脳®メソッド × 宝地図</title>
+<meta name="description" content="2027年2月13日（土）10:00〜12:00、札幌・旧永山武四郎邸。AIで夢を描き、声で魂を解き放つ2時間。ハピ脳®メソッド 蘭野いっこ × しあわせの歌唄い 本間桜子。AI初心者大歓迎・スマホだけでOK。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Klee+One:wght@600&display=swap">
+
+<!-- ============================================================
+     2027年2月13日（土）札幌・旧永山邸 LP
+
+     ★ 直す場所（ここだけ直せばOK）
+       (1) 決済リンク（早割4,500円）… 「STRIPE_EARLY」で検索
+       (2) 決済リンク（通常5,000円）… 「STRIPE_NORMAL」で検索
+       (3) 公式LINE            … 「lin.ee」で検索
+       (4) 定員                … 「定員」で検索
+       (5) 画像 … flyer.webp / ikko.jpg / sakurako.jpg / kaijo.jpg / book.jpg
+     ============================================================ -->
+
+<style>
+/* ----- いろの設定（和モダン：赤 × クリーム × 金） ----- */
+:root{
+  --paper:   #fffdf5;
+  --paper2:  #fff9ec;
+  --paper3:  #fdeee2;
+  --card:    #ffffff;
+  --line:    #f3ddd0;
+
+  --red:     #c8243a;
+  --red-dp:  #9e1626;
+  --red-lt:  #f7d7da;
+  --gold:    #bf9a2e;
+  --green:   #5f8f4a;
+
+  --ink:     #2b2226;
+  --ink-sub: #534449;
+
+  --shadow:   0 10px 26px rgba(170,90,80,.14), 0 3px 8px rgba(140,70,60,.06);
+  --shadow-l: 0 18px 42px rgba(170,90,80,.20), 0 4px 10px rgba(140,70,60,.08);
+
+  --round: "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic UI",sans-serif;
+  --body:  "Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;
+}
+
+*{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+
+body{
+  background:var(--paper);
+  font-family:var(--body);
+  color:var(--ink);
+  line-height:1.9;
+  font-size:19px;
+  font-weight:600;
+  letter-spacing:.02em;
+  padding-bottom:84px;
+  overflow-x:hidden;
+}
+img{ max-width:100%; display:block; }
+.wrap{ width:100%; max-width:680px; margin:0 auto; padding:0 18px; }
+section{ padding:50px 0; scroll-margin-top:76px; }
+.bg2{ background:var(--paper2); }
+.bg3{ background:var(--paper3); }
+
+h2{
+  font-family:var(--round); font-weight:900;
+  font-size:1.6rem; line-height:1.6; text-align:center;
+  color:var(--red-dp); margin-bottom:26px; text-wrap:balance;
+}
+h2 .em{ color:var(--gold); }
+h2::after{
+  content:"❁"; display:block; font-size:1rem; color:var(--red-lt); margin-top:8px;
+}
+.lead{ text-align:center; color:var(--ink-sub); font-size:1rem; margin-bottom:26px; line-height:1.9; }
+
+p{ margin-bottom:1em; }
+p:last-child{ margin-bottom:0; }
+strong{ color:var(--red-dp); }
+.mk{ background:linear-gradient(transparent 62%, #ffe9a8 62%); font-weight:700; }
+
+html.js .fade{ opacity:0; transform:translateY(20px); transition:opacity .7s ease, transform .7s ease; }
+html.js .fade.on{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ html.js .fade{ opacity:1; transform:none; transition:none; } }
+
+/* ===== 上のバー ===== */
+.topbar{
+  position:fixed; top:0; left:0; right:0; z-index:60;
+  background:rgba(255,253,245,.96); backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--red-lt);
+  display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 14px;
+}
+.topbar .ttl{
+  font-family:var(--round); font-weight:700; font-size:.92rem; color:var(--red-dp); line-height:1.3;
+}
+.topbar .ttl small{ display:block; font-size:.68rem; color:var(--ink-sub); font-weight:500; }
+.topbar .mini{
+  background:linear-gradient(135deg,#e04a5c,#b31b2e); color:#fff; text-decoration:none;
+  font-family:var(--round); font-weight:700; font-size:.88rem;
+  padding:9px 16px; border-radius:100px; white-space:nowrap;
+  box-shadow:0 4px 12px rgba(179,27,46,.35);
+}
+
+/* ===== ヒーロー ===== */
+.hero{
+  padding:84px 0 40px; text-align:center; position:relative; overflow:hidden;
+  background:
+    radial-gradient(120% 60% at 50% 0%, #fff4cf 0%, rgba(255,244,207,0) 62%),
+    linear-gradient(170deg,#fdeccd 0%,#fff6e3 50%,#fffdf5 100%);
+}
+.ribbon{
+  display:inline-block; background:linear-gradient(135deg,#e05566,#b31b2e);
+  color:#fff; font-family:var(--round); font-weight:700; font-size:.92rem;
+  padding:7px 22px; border-radius:100px; margin-bottom:16px;
+  box-shadow:0 5px 14px rgba(179,27,46,.3);
+}
+.headimg{ max-width:520px; margin:0 auto 20px; padding:0 14px; position:relative; z-index:1; }
+.headimg img{
+  width:100%; height:auto; border-radius:14px;
+  box-shadow:0 12px 30px rgba(170,90,80,.26);
+}
+.hidden-ttl{
+  position:absolute; width:1px; height:1px; overflow:hidden;
+  clip:rect(0 0 0 0); white-space:nowrap;
+}
+.hero .sub{ font-size:1.02rem; color:var(--ink-sub); margin-bottom:22px; line-height:1.9; }
+
+/* 日時カード */
+.when{
+  background:var(--card); border-radius:20px; box-shadow:var(--shadow-l);
+  max-width:520px; margin:0 auto 20px; padding:22px 20px 20px;
+  border:3px solid #fff;
+}
+.when .date{
+  font-family:var(--round); font-weight:900; color:var(--red);
+  font-size:3rem; line-height:1.1;
+}
+.when .date small{ font-size:1.2rem; vertical-align:.4em; margin-left:4px; }
+.when .time{ font-family:var(--round); font-weight:700; font-size:1.5rem; color:var(--ink); }
+.when .uketsuke{
+  display:inline-block; font-family:var(--round); font-weight:700; font-size:.92rem;
+  color:var(--red-dp); background:var(--paper3);
+  padding:4px 16px; border-radius:100px; margin:6px 0 12px;
+}
+.when .place{ font-size:1rem; line-height:1.7; color:var(--ink); }
+.when .place b{ color:var(--red-dp); font-size:1.1rem; }
+.when .place small{ display:block; color:var(--ink-sub); font-size:.88rem; margin-top:4px; }
+.when .fee{
+  margin-top:14px; padding-top:14px; border-top:2px dotted var(--line);
+  font-family:var(--round); font-weight:900; font-size:1.7rem; color:var(--red-dp);
+}
+.when .fee .was{
+  font-family:var(--body); font-size:.95rem; color:var(--ink-sub); font-weight:600;
+  text-decoration:line-through; margin-right:8px;
+}
+.when .fee small{ display:block; font-family:var(--body); font-size:.82rem; color:var(--ink-sub); font-weight:600; margin-top:2px; }
+.hayawari{
+  display:inline-block; background:linear-gradient(135deg,#f0c24a,#c9971f); color:#fff;
+  font-family:var(--round); font-weight:900; font-size:.86rem;
+  padding:4px 14px; border-radius:100px; margin-bottom:6px;
+  box-shadow:0 4px 10px rgba(201,151,31,.3);
+}
+
+/* バッジ */
+.badges{ display:flex; flex-wrap:wrap; justify-content:center; gap:7px; margin-bottom:20px; }
+.badge{
+  font-family:var(--round); font-weight:700; font-size:.88rem;
+  padding:7px 14px; border-radius:100px; background:#fff; color:var(--red-dp);
+  border:2px solid var(--red-lt); box-shadow:0 3px 8px rgba(170,90,80,.12);
+}
+.badge.g{ color:var(--green); border-color:#cfe3c2; }
+
+/* ボタン */
+.btn{
+  display:block; width:100%; max-width:420px; margin:0 auto;
+  font-family:var(--round); font-weight:900;
+  background:linear-gradient(135deg,#e2596a 0%,#c8243a 55%,#a81528 100%);
+  color:#fff; text-decoration:none; text-align:center;
+  font-size:1.26rem; letter-spacing:.04em;
+  padding:19px 20px; border-radius:100px;
+  box-shadow:0 12px 26px rgba(168,21,40,.34), inset 0 1px 0 rgba(255,255,255,.4);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.btn:hover{ transform:translateY(-3px); box-shadow:0 18px 34px rgba(168,21,40,.4), inset 0 1px 0 rgba(255,255,255,.4); }
+.btn small{ display:block; font-family:var(--body); font-weight:600; font-size:.82rem; opacity:.95; margin-top:4px; }
+.btn.line{ background:linear-gradient(135deg,#7dd36a,#46a832); box-shadow:0 12px 26px rgba(70,168,50,.32); }
+.btn-note{ text-align:center; font-size:.92rem; color:var(--ink-sub); margin-top:12px; line-height:1.8; }
+.btn + .btn{ margin-top:12px; }
+
+.cta{
+  background:linear-gradient(150deg,#fff3ea,#fffaee);
+  border:3px dashed var(--red-lt); border-radius:22px;
+  padding:26px 18px; max-width:540px; margin:30px auto 0; text-align:center;
+}
+.cta .t{
+  font-family:var(--round); font-weight:900; font-size:1.2rem;
+  color:var(--red-dp); line-height:1.7; margin-bottom:16px;
+}
+
+.sticky{
+  position:fixed; left:0; right:0; bottom:0; z-index:60;
+  background:rgba(255,253,245,.97); border-top:2px solid var(--red-lt);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  backdrop-filter:blur(8px);
+}
+.sticky .btn{ padding:14px 20px; font-size:1.1rem; }
+
+/* ===== 2つの時間 ===== */
+.two{ display:grid; gap:14px; max-width:620px; margin:0 auto; }
+.two .card{
+  background:var(--card); border-radius:20px; box-shadow:var(--shadow);
+  border:2px solid var(--red-lt); overflow:hidden;
+}
+.two .card .hd{
+  background:linear-gradient(135deg,#e2596a,#b31b2e); color:#fff;
+  font-family:var(--round); font-weight:900; font-size:1.15rem;
+  padding:12px 18px; line-height:1.5;
+}
+.two .card .hd small{ display:block; font-family:var(--body); font-size:.8rem; font-weight:600; opacity:.95; }
+.two .card .bd{ padding:18px 20px; font-size:1rem; line-height:1.9; }
+.two .card .bd ul{ list-style:none; }
+.two .card .bd li{ padding-left:26px; position:relative; margin-bottom:8px; }
+.two .card .bd li::before{
+  content:"❁"; position:absolute; left:2px; top:0; color:var(--red-lt); font-size:1rem;
+}
+.two .card.b .hd{ background:linear-gradient(135deg,#d9a03c,#b07d12); }
+.two .card.b{ border-color:#f0e0bb; }
+.two .card.b .bd li::before{ color:#edd79a; }
+
+/* ===== お悩み ===== */
+.worry{ max-width:560px; margin:0 auto; }
+.worry li{
+  list-style:none; background:var(--card); border-radius:100px;
+  box-shadow:var(--shadow); padding:14px 20px 14px 50px;
+  margin-bottom:10px; font-size:1.02rem; position:relative;
+}
+.worry li::before{ content:"💭"; position:absolute; left:18px; top:13px; font-size:1.1rem; }
+@media (max-width:600px){
+  .worry li{ border-radius:18px; }
+}
+
+/* ===== タイムテーブル ===== */
+.tt{ max-width:560px; margin:0 auto; }
+.ttrow{
+  display:flex; gap:14px; background:var(--card); border-radius:18px;
+  box-shadow:var(--shadow); padding:16px 18px; margin-bottom:10px;
+  border-left:8px solid var(--red-lt);
+}
+.ttrow .t{
+  flex:0 0 96px; font-family:var(--round); font-weight:900;
+  font-size:1.02rem; color:var(--red); line-height:1.5;
+}
+.ttrow .t small{ display:block; font-family:var(--body); font-size:.76rem; color:var(--ink-sub); font-weight:600; }
+.ttrow .c{ flex:1; }
+.ttrow .c b{ display:block; font-family:var(--round); font-weight:900; font-size:1.08rem; color:var(--red-dp); margin-bottom:3px; }
+.ttrow .c span{ font-size:.95rem; color:var(--ink-sub); line-height:1.8; }
+.ttrow.br{ border-left-color:#e5ddc8; background:var(--paper2); }
+.ttrow.br .t{ color:var(--gold); }
+.ttrow.gd{ border-left-color:#edd79a; }
+.ttrow.gd .t{ color:#b07d12; }
+.ttrow.gd .c b{ color:#8f6508; }
+@media (max-width:600px){
+  .ttrow{ flex-direction:column; gap:6px; }
+  .ttrow .t{ flex:none; }
+}
+
+/* ===== 当日の流れ（STEP） ===== */
+.flow{ max-width:560px; margin:0 auto; }
+.flowstep{
+  background:var(--card); border-radius:20px; box-shadow:var(--shadow);
+  padding:22px 20px; margin-bottom:10px; border-left:8px solid var(--red-lt);
+}
+.flowstep .n{
+  display:inline-block; font-family:var(--round); font-weight:700; font-size:.8rem;
+  color:#fff; background:var(--red); padding:3px 14px; border-radius:100px; margin-bottom:8px;
+}
+.flowstep h3{ font-family:var(--round); font-weight:900; font-size:1.24rem; color:var(--red-dp); margin-bottom:7px; }
+.flowstep p{ font-size:.98rem; color:var(--ink-sub); line-height:1.85; }
+.flowarrow{ text-align:center; color:var(--red-lt); font-size:1.5rem; margin:-4px 0 6px; }
+
+/* ===== 会場 ===== */
+.venue{
+  max-width:600px; margin:0 auto; background:var(--card);
+  border-radius:20px; box-shadow:var(--shadow-l); overflow:hidden; border:4px solid #fff;
+}
+.venue img{ width:100%; height:auto; }
+.venue .bd{ padding:20px 20px 22px; }
+.venue .nm{ font-family:var(--round); font-weight:900; font-size:1.4rem; color:var(--red-dp); line-height:1.5; }
+.venue .nm small{ display:block; font-family:var(--body); font-size:.86rem; color:var(--ink-sub); font-weight:600; margin-top:4px; }
+.venue .tx{ font-size:.97rem; color:var(--ink-sub); line-height:1.95; margin-top:12px; }
+.venue .map{
+  display:inline-block; margin-top:12px; font-family:var(--round); font-weight:700;
+  color:var(--red-dp); text-decoration:none; border-bottom:2px solid var(--red-lt);
+}
+
+/* ===== 講師 ===== */
+.prof{
+  max-width:580px; margin:0 auto 16px; background:var(--card);
+  border-radius:22px; box-shadow:var(--shadow-l); padding:30px 22px; text-align:center;
+  border:3px solid #fff;
+}
+.prof .photo{
+  width:150px; height:150px; border-radius:50%; object-fit:cover; margin:0 auto 16px;
+  border:5px solid #fff; box-shadow:0 12px 26px rgba(170,90,80,.3);
+}
+.prof .photo.top{ object-position:center 18%; }
+.prof .role{ font-family:var(--round); font-weight:700; font-size:.95rem; color:var(--gold); margin-bottom:4px; }
+.prof .name{ font-family:var(--round); font-weight:900; font-size:1.75rem; color:var(--red-dp); }
+.prof .name small{ display:block; font-family:var(--body); font-size:.8rem; color:var(--ink-sub); font-weight:600; margin-top:2px; }
+.prof .creds{
+  font-size:.97rem; color:var(--ink-sub); line-height:1.95;
+  background:var(--paper3); border-radius:14px; padding:14px 16px; margin:16px 0;
+  text-align:left;
+}
+.prof .story{ text-align:left; font-size:1rem; }
+.book{
+  display:flex; gap:14px; align-items:center; text-align:left;
+  background:var(--paper2); border-radius:14px; padding:14px 15px; margin-top:18px;
+}
+.book img{ width:72px; flex:0 0 72px; border-radius:4px; box-shadow:0 6px 14px rgba(150,90,80,.25); }
+.book .t{ font-family:var(--round); font-weight:700; font-size:1.06rem; color:var(--red-dp); line-height:1.5; }
+.book .s{
+  display:inline-block; font-size:.76rem; color:#fff; font-family:var(--round); font-weight:700;
+  background:var(--gold); padding:2px 10px; border-radius:100px; margin-top:6px;
+}
+
+/* ===== 開催概要 ===== */
+.detail{
+  max-width:580px; margin:0 auto; background:var(--card);
+  border-radius:20px; box-shadow:var(--shadow); overflow:hidden; border:2px solid var(--red-lt);
+}
+.detail .row{ display:flex; border-bottom:2px dotted var(--line); font-size:1rem; }
+.detail .row:last-child{ border-bottom:none; }
+.detail .k{
+  flex:0 0 96px; background:var(--paper3); padding:14px 12px;
+  font-family:var(--round); font-weight:700; font-size:.92rem; color:var(--red-dp);
+}
+.detail .v{ flex:1; padding:14px 16px; line-height:1.8; }
+.detail .v small{ color:var(--ink-sub); font-size:.88rem; }
+.detail .v a{ color:var(--red-dp); }
+.detail .fee{ font-family:var(--round); font-weight:900; font-size:1.5rem; color:var(--red-dp); }
+.caution{
+  max-width:580px; margin:16px auto 0; background:#fff7f3;
+  border:2px solid var(--red-lt); border-radius:16px; padding:16px 18px;
+  font-size:.95rem; color:var(--ink-sub); line-height:1.85;
+}
+.caution b{ color:var(--red-dp); }
+
+/* ===== お花のかざり ===== */
+.fl{ display:inline-block; vertical-align:middle; }
+.fl.pink{ color:#f6c9ce; }
+.fl.deep{ color:#e58e97; }
+.fl.gold{ color:#f0dca8; }
+
+.hero .deco{ position:absolute; pointer-events:none; z-index:0; }
+.hero .deco.tl{ top:250px; left:-16px; }
+.hero .deco.tr{ top:266px; right:-18px; }
+.hero .deco.bl{ bottom:-10px; left:-20px; }
+.hero .deco.br{ bottom:6px; right:-10px; }
+.hero .deco .fl{ filter:drop-shadow(0 2px 4px rgba(170,110,100,.18)); }
+
+.fdiv{ display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:14px; }
+.fdiv .bar{ width:36px; height:2px; background:#f2d6cc; border-radius:2px; }
+
+/* ===== FAQ ===== */
+.faq{ max-width:600px; margin:0 auto; }
+.faq details{
+  background:var(--card); border-radius:16px; box-shadow:var(--shadow);
+  margin-bottom:10px; overflow:hidden; border:2px solid var(--red-lt);
+}
+.faq summary{
+  cursor:pointer; list-style:none; padding:16px 42px 16px 48px; position:relative;
+  font-family:var(--round); font-weight:700; font-size:1.06rem; color:var(--ink);
+}
+.faq summary::-webkit-details-marker{ display:none; }
+.faq summary::before{
+  content:"Q"; position:absolute; left:18px; top:14px;
+  font-family:var(--round); font-weight:900; color:var(--red); font-size:1.2rem;
+}
+.faq summary::after{ content:"＋"; position:absolute; right:18px; top:16px; color:var(--red); font-weight:700; }
+.faq details[open] summary::after{ content:"－"; }
+.faq .a{ padding:0 20px 18px 48px; font-size:.98rem; color:var(--ink-sub); line-height:1.95; }
+
+/* ===== さいご ===== */
+.closing{
+  text-align:center; padding:52px 0 58px;
+  background:linear-gradient(190deg,#fffdf5 0%,#fdeccd 100%);
+}
+.closing .msg{
+  font-family:var(--round); font-weight:700; font-size:1.2rem;
+  color:var(--red-dp); line-height:2.05; margin-bottom:26px;
+}
+.closing .sign{ font-size:.96rem; color:var(--ink-sub); margin-top:24px; line-height:1.9; }
+
+footer{
+  background:#fff; color:var(--ink-sub); text-align:center;
+  padding:24px 0; font-size:.85rem; border-top:2px solid var(--red-lt);
+  font-family:var(--round); font-weight:500;
+}
+
+@media (min-width:760px){
+  body{ font-size:19.5px; padding-bottom:0; }
+  .sticky{ display:none; }
+  .wrap{ max-width:900px; }
+  .hero{ padding:88px 0 56px; }
+  .headimg{ max-width:560px; }
+  h2{ font-size:2rem; }
+  section{ padding:72px 0; }
+  .two{ grid-template-columns:1fr 1fr; max-width:860px; }
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.className += ' js';</script>
+
+<!-- お花の形（1回だけ作って、ページのあちこちで使いまわします） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="flower" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <circle cx="50" cy="24" r="17"/>
+      <circle cx="50" cy="24" r="17" transform="rotate(72 50 50)"/>
+      <circle cx="50" cy="24" r="17" transform="rotate(144 50 50)"/>
+      <circle cx="50" cy="24" r="17" transform="rotate(216 50 50)"/>
+      <circle cx="50" cy="24" r="17" transform="rotate(288 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="11" fill="#f2cf82"/>
+    <circle cx="50" cy="50" r="5" fill="#e8b85c"/>
+  </symbol>
+</svg>
+
+<!-- 上のバー -->
+<div class="topbar">
+  <div class="ttl">AI×声で2027年 するっと夢を叶える♡<small>2/13（土）札幌・旧永山邸</small></div>
+  <a class="mini" href="STRIPE_EARLY">お申し込み</a>
+</div>
+
+
+<!-- ============================================================
+     1. ヒーロー
+     ============================================================ -->
+<header class="hero">
+  <div class="deco tl"><svg class="fl pink" width="56" height="56"><use href="#flower"/></svg></div>
+  <div class="deco tr"><svg class="fl deep" width="46" height="46"><use href="#flower"/></svg></div>
+  <div class="deco bl"><svg class="fl gold" width="64" height="64"><use href="#flower"/></svg></div>
+  <div class="deco br"><svg class="fl pink" width="48" height="48"><use href="#flower"/></svg></div>
+
+  <div class="wrap">
+    <h1 class="hidden-ttl">AI×声で2027年 するっと夢を叶える♡ 最高の私に会いにいこう｜ハピ脳®メソッド × 宝地図｜2027年2月13日（土）札幌・旧永山邸</h1>
+
+    <div class="headimg">
+      <img src="flyer.webp" alt="AI×声で2027年 するっと夢を叶える♡ 2月13日（土）10:00〜12:00 札幌・旧永山邸">
+    </div>
+
+    <p class="sub">
+      AIで、2027年の<strong>最高の私</strong>を描く。<br>
+      声で、おなかの底から<strong>その私を呼び出す</strong>。<br>
+      そんな2時間を、歴史ある場所で。
+    </p>
+
+    <div class="when">
+      <div class="date">2<small>月</small>13<small>日</small><small>（土）</small></div>
+      <div class="time">10:00〜12:00</div>
+      <div class="uketsuke">受付開始 9:45</div>
+      <div class="place">
+        <b>札幌・旧永山武四郎邸</b>
+        <small>札幌市中央区北2条東6丁目／地下鉄「バスセンター前」駅 徒歩5分</small>
+      </div>
+      <div class="fee">
+        <span class="hayawari">1月31日までの早割</span><br>
+        <span class="was">5,000円</span>4,500円
+        <small>2月1日から 5,000円になります</small>
+      </div>
+    </div>
+
+    <div class="badges">
+      <span class="badge">AI初心者 大歓迎！</span>
+      <span class="badge g">スマホだけでOK</span>
+      <span class="badge">ChatGPTを使います</span>
+      <span class="badge">定員 15名</span>
+    </div>
+
+    <a class="btn" href="STRIPE_EARLY">お申し込みはこちら<small>早割 4,500円（1月31日まで）</small></a>
+    <p class="btn-note">お支払いまで、3分ほどで終わります</p>
+  </div>
+</header>
+
+
+<!-- ============================================================
+     2. こんな方へ
+     ============================================================ -->
+<section class="bg2">
+  <div class="wrap fade">
+    <div class="fdiv"><span class="bar"></span><svg class="fl pink" width="20" height="20"><use href="#flower"/></svg><svg class="fl deep" width="27" height="27"><use href="#flower"/></svg><svg class="fl gold" width="20" height="20"><use href="#flower"/></svg><span class="bar"></span></div>
+    <h2>こんな方へ</h2>
+
+    <ul class="worry">
+      <li>2027年、もっとステージアップしたい！</li>
+      <li>やりたいことはあるのに、なぜか動き出せない</li>
+      <li>自分の「本当の望み」が、よく分からない・・</li>
+      <li>AIは気になるけれど、むずかしそう・・</li>
+      <li>AIはよく使うけど、未来の自分に会ってみたい</li>
+      <li>体がゆるむ感覚を知りたい</li>
+      <li>夢をするっと叶える方法を知りたい</li>
+      <li>実際に、声と体を使ってみたい</li>
+    </ul>
+
+    <p class="lead" style="margin-top:26px;">
+      ひとつでも「あ、私だ」と思ったら、<br>
+      <strong>この2時間は、きっと役に立ちます。</strong>
+    </p>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     3. この2時間ですること
+     ============================================================ -->
+<section>
+  <div class="wrap fade">
+    <h2>AIで夢を描き、<br>声で魂を解き放つ</h2>
+    <p class="lead">まったくちがう2つの入り口から、<br>「2027年の最高の私」に会いにいきます。</p>
+
+    <div class="two">
+      <div class="card">
+        <div class="hd">① AI宝地図<small>蘭野いっこ（ハピ脳®メソッド）</small></div>
+        <div class="bd">
+          <ul>
+            <li>脳のしくみから、<strong>なぜ叶わなかったのか</strong>をひも解きます</li>
+            <li>2027年の「最高の私」を、ことばにします</li>
+            <li>その私を、<strong>AIで1枚の絵に</strong>します</li>
+            <li>できた絵が、あなたの<strong>宝地図</strong>になります</li>
+          </ul>
+          <p style="margin-top:12px;font-size:.92rem;color:var(--ink-sub);">
+            ※ スマホのChatGPTを使います。はじめての方も、その場で一緒にやるので大丈夫です。
+          </p>
+        </div>
+      </div>
+
+      <div class="card b">
+        <div class="hd">② 愛の振動ボイス<small>本間桜子（しあわせの歌唄い）</small></div>
+        <div class="bd">
+          <ul>
+            <li>2027年の私は、<strong>どんな声のトーンで、何を話しているか</strong></li>
+            <li>イメージのワークで、その声に近づいていきます</li>
+            <li>そして、<strong>実際に、声に出してみます</strong></li>
+            <li>体をゆるめて出す声は、ふだんの声とぜんぜんちがいます</li>
+          </ul>
+          <p style="margin-top:14px;font-size:.97rem;line-height:1.9;">
+            声は、<strong>世界にひとつだけの楽器</strong>。<br>
+            生きている間だけの、自分だけの音色です。
+          </p>
+          <p style="margin-top:12px;font-size:.92rem;color:var(--ink-sub);">
+            ※ 歌はうたいません。うまく出せなくて、まったく大丈夫です。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="t">未来の自分が、会いに来る。<br>声に出して、体に、潜在意識に響かせる。<br>2027年が、未来が、動きはじめます♡</p>
+      <a class="btn" href="STRIPE_EARLY">お申し込みはこちら<small>早割 4,500円（1月31日まで）</small></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     4. 当日のタイムテーブル
+     ============================================================ -->
+<section class="bg3">
+  <div class="wrap fade">
+    <h2>当日の流れ</h2>
+
+    <div class="tt">
+      <div class="ttrow br">
+        <div class="t">9:45<small>受付開始</small></div>
+        <div class="c"><b>受付</b><span>お早めにお越しください。</span></div>
+      </div>
+      <div class="ttrow">
+        <div class="t">10:00<small>〜11:10</small></div>
+        <div class="c"><b>AI宝地図（蘭野いっこ）</b><span>叶わなかった理由を、脳のしくみからひも解きます。そのあと、2027年の最高の私をことばにして、AIで絵にします。</span></div>
+      </div>
+      <div class="ttrow br">
+        <div class="t">11:10<small>〜11:20</small></div>
+        <div class="c"><b>休憩</b><span>10分ほど、ひと息つきましょう。</span></div>
+      </div>
+      <div class="ttrow gd">
+        <div class="t">11:20<small>〜11:50</small></div>
+        <div class="c"><b>愛の振動ボイス（本間桜子）</b><span>2027年の私は、どんな声で、何を話しているか。イメージのワークをしながら、実際に声に出していきます。</span></div>
+      </div>
+      <div class="ttrow br">
+        <div class="t">11:50<small>〜12:00</small></div>
+        <div class="c"><b>記念撮影・おかたづけ</b><span>みんなで1枚、記念に残しましょう♡</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     5. 会場
+     ============================================================ -->
+<section>
+  <div class="wrap fade">
+    <h2>会場は、<br>歴史ある場所で</h2>
+
+    <div class="venue">
+      <img src="kaijo.jpg" alt="旧永山武四郎邸">
+      <div class="bd">
+        <div class="nm">旧永山武四郎邸<small>札幌市中央区北2条東6丁目／地下鉄東西線「バスセンター前」駅 徒歩5分</small></div>
+        <p class="tx">
+          明治前半期に建てられた、北海道の<strong>和洋折衷の上流住宅</strong>です。<br>
+          のちに三菱合資会社が買い取り、重役の宿泊所や、札幌出張員の事務所として使われました。<br>
+          重厚で、でも簡素。和と洋が混ざりあっていく、その途中の姿が、そのまま残っています。
+        </p>
+        <p class="tx" style="margin-top:10px;">
+          こういう場所で描く2027年は、<strong>いつもと少しちがう</strong>気がします。
+        </p>
+        <a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E6%B0%B8%E5%B1%B1%E6%AD%A6%E5%9B%9B%E9%83%8E%E9%82%B8" target="_blank" rel="noopener">▶ 地図をひらく</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     6. 講師
+     ============================================================ -->
+<section class="bg2">
+  <div class="wrap fade">
+    <h2>講師</h2>
+
+    <!-- 蘭野いっこ -->
+    <div class="prof">
+      <img class="photo" src="ikko.jpg" alt="蘭野いっこ">
+      <div class="role">メイン講師｜ハピ脳®メソッド開発者</div>
+      <div class="name">蘭野 いっこ<small>花咲きアカデミー</small></div>
+
+      <div class="creds">
+        インナーチャイルドセラピー × 脳科学 × 魂の個性。<br>
+        「頑張らなくても、するりと叶う」をお伝えしています。<br>
+        毎朝のLINEオープンチャットライブは、2年半つづいています。
+      </div>
+
+      <div class="story">
+        <p>
+          かつては、頑張る順番が逆でした。<br>
+          <strong>「結果を出せば、安心できる」</strong>と思って、ずっと走っていたんです。
+        </p>
+        <p>
+          でも、順番を入れかえたら、ふしぎと現実が動きはじめました。<br>
+          カンヌ国際映画祭のレッドカーペット、国連大学でのイベント、名古屋での講演会。<br>
+          どれも「頑張ったから」ではなくて、<strong>先に安心感をつくったから</strong>でした。
+        </p>
+        <p>
+          その順番を、2時間でお伝えします。
+        </p>
+      </div>
+
+      <div class="book">
+        <img src="book.jpg" alt="幸せ脳へのふしぎな旅">
+        <div>
+          <div class="t">『幸せ脳へのふしぎな旅』</div>
+          <span class="s">著書</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 本間桜子 -->
+    <div class="prof">
+      <img class="photo top" src="sakurako.jpg" alt="本間桜子">
+      <div class="role">主催・声のレッスン｜しあわせの歌唄い</div>
+      <div class="name">本間 桜子<small>ほんま さくらこ／声楽家</small></div>
+
+      <div class="creds">
+        札幌大谷短期大学 音楽科声楽コース卒業、同専攻科修了。卒業時、教育長賞を受賞。<br>
+        声楽講師・合唱指導をしながら、オペラやミュージカルにも出演。<br>
+        2018年、自作曲をふくむCD『Birth』を発売。<br>
+        2024年より、河内国一宮 枚岡神社にて毎年、奉納演奏。<br>
+        愛の振動ボイスレッスン／愛と祈り合唱団 主宰。
+      </div>
+
+      <div class="story">
+        <p>
+          演奏や指導をつづけるなかで、<strong>心とからだのバランスで、声が変わる</strong>ことを何度も体験されたそうです。
+        </p>
+        <p>
+          そこから生まれたのが「愛の振動ボイスレッスン」。<br>
+          声は、<strong>世界にひとつだけの楽器</strong>。生きている間だけの、自分の音色です。
+        </p>
+        <p>
+          「しあわせの歌唄い」という名前には、<strong>だれもがもともと持っている“しあわせの波動”に、光をあてたい</strong>という思いが込められています。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     7. お申し込みの流れ
+     ============================================================ -->
+<section>
+  <div class="wrap fade">
+    <h2>お申し込みの流れ<span style="display:block;font-size:.95rem;color:var(--ink-sub);font-weight:500;margin-top:8px;">3分で終わります</span></h2>
+
+    <div class="flow">
+      <div class="flowstep">
+        <span class="n">STEP 1</span>
+        <h3>ボタンを押す</h3>
+        <p>このページの「お申し込みはこちら」を押すと、お申し込みの画面がひらきます。</p>
+      </div>
+      <p class="flowarrow">▼</p>
+      <div class="flowstep">
+        <span class="n">STEP 2</span>
+        <h3>ご記入＆カードでお支払い</h3>
+        <p>お名前・メールアドレス・お電話番号・LINEのお名前をご記入いただき、そのままクレジットカードでお支払いください。<br><small>※領収書はメールで自動的に届きます</small></p>
+      </div>
+      <p class="flowarrow">▼</p>
+      <div class="flowstep">
+        <span class="n">STEP 3</span>
+        <h3>公式LINEにご登録ください</h3>
+        <p>お支払いが終わると、<strong>公式LINEの登録画面が自動でひらきます。</strong>ご登録のあと、必ず<strong>「札幌」</strong>とコメントを送ってくださいね！<br>当日のご案内や、事前のご質問は、すべてこちらでやりとりします。</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p class="t">2月13日、札幌でお待ちしています♡</p>
+      <a class="btn" href="STRIPE_EARLY">お申し込みはこちら<small>早割 4,500円（1月31日まで）</small></a>
+      <a class="btn line" href="https://lin.ee/v4imfbp" style="margin-top:12px;">ご質問は、公式LINEから</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     8. 開催概要
+     ============================================================ -->
+<section class="bg3">
+  <div class="wrap fade">
+    <div class="fdiv"><span class="bar"></span><svg class="fl pink" width="20" height="20"><use href="#flower"/></svg><svg class="fl deep" width="27" height="27"><use href="#flower"/></svg><svg class="fl gold" width="20" height="20"><use href="#flower"/></svg><span class="bar"></span></div>
+    <h2>開催概要</h2>
+
+    <div class="detail">
+      <div class="row"><div class="k">日　時</div><div class="v">2027年2月13日（土）<br>10:00〜12:00（2時間）<br><small>※受付開始 9:45</small></div></div>
+      <div class="row"><div class="k">会　場</div><div class="v">
+        <b>旧永山武四郎邸</b><br>
+        札幌市中央区北2条東6丁目<br>
+        <small>地下鉄東西線「バスセンター前」駅 徒歩5分</small><br>
+        <a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E6%B0%B8%E5%B1%B1%E6%AD%A6%E5%9B%9B%E9%83%8E%E9%82%B8" target="_blank" rel="noopener">▶ 地図をひらく</a>
+      </div></div>
+      <div class="row"><div class="k">参加費</div><div class="v">
+        <span class="fee">4,500円</span><br>
+        <small><b>1月31日までの早割です。</b><br>2月1日から 5,000円になります。<br>※クレジットカードでのお支払いです</small>
+      </div></div>
+      <!-- ★定員：直すときは、ここと、ヒーローのバッジ（定員 15名）の2か所 -->
+      <div class="row"><div class="k">定　員</div><div class="v">15名<br><small>※定員になりしだい締め切ります</small></div></div>
+      <div class="row"><div class="k">講　師</div><div class="v">蘭野いっこ（ハピ脳®メソッド開発者）<br>本間桜子（しあわせの歌唄い）</div></div>
+      <div class="row"><div class="k">主　催</div><div class="v">本間桜子</div></div>
+      <div class="row"><div class="k">持ち物</div><div class="v">
+        <b>スマートフォン</b>（ChatGPTが使える状態にしてきてください）<br>
+        <small>・無料版で大丈夫です<br>・AIがはじめての方も大丈夫です<br>・準備でわからないことは、事前に公式LINEでご質問ください</small>
+      </div></div>
+      <div class="row"><div class="k">お申込み</div><div class="v">このページのボタンより<br><small>※お支払いをもって、お申し込み完了となります</small></div></div>
+      <div class="row"><div class="k">お問合せ</div><div class="v">公式LINEより承ります</div></div>
+    </div>
+
+    <div class="caution">
+      <b>※キャンセルについて</b><br>
+      申し訳ありませんが、<b>お申し込み後のキャンセル・ご返金はできません。</b>会場のご準備がありますため、ご了承のうえお申し込みください。<br>
+      ただし、<b>どうしても来られなくなった場合は、お席をどなたかにお譲りいただけます。</b>その場合は、事前に公式LINEでお知らせくださいね。
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     9. よくあるご質問
+     ============================================================ -->
+<section>
+  <div class="wrap fade">
+    <h2>よくあるご質問</h2>
+
+    <div class="faq">
+      <details open>
+        <summary>AIを使ったことがありません。大丈夫ですか？</summary>
+        <div class="a">大丈夫です。むしろ、<b>はじめての方のための会</b>です。その場で一緒に、ひとつずつ進めます。スマホの準備でわからないことがあれば、<b>事前に公式LINEでご質問ください</b>（無料です）。</div>
+      </details>
+      <details>
+        <summary>ChatGPTは、有料版が必要ですか？</summary>
+        <div class="a">いいえ、<b>無料版で大丈夫</b>です。スマホにアプリを入れて、使える状態にしてきてください。入れ方がわからない方は、公式LINEでお声がけくださいね。</div>
+      </details>
+      <details>
+        <summary>歌がうまくないのですが…</summary>
+        <div class="a">歌はうたいません。<b>「2027年の私なら、どんな声で話しているかな？」</b>を、イメージして声に出してみる時間です。うまく出せなくて、まったく問題ありません。</div>
+      </details>
+      <details>
+        <summary>パソコンは必要ですか？</summary>
+        <div class="a">いりません。<b>スマートフォンだけでOK</b>です。</div>
+      </details>
+      <details>
+        <summary>途中から参加・途中で退出はできますか？</summary>
+        <div class="a">前半と後半がつながっている内容ですので、<b>最初から最後までご参加いただける方</b>にお申し込みいただけたらうれしいです。</div>
+      </details>
+      <details>
+        <summary>お支払いは、当日ではだめですか？</summary>
+        <div class="a">申し訳ありません、<b>事前のクレジットカード決済のみ</b>とさせていただいています。お申し込みのボタンから、そのままお支払いいただけます。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     10. さいごに
+     ============================================================ -->
+<section class="closing">
+  <div class="wrap fade">
+    <p class="msg">
+      2027年、どんな1年にしたいですか。<br><br>
+      頭の中にあるうちは、まだぼんやりしています。<br>
+      でも、<strong>絵になって、声に出た瞬間</strong>、<br>
+      それは急に、ほんとうのことになります。<br><br>
+      最高の私に、会いにいきましょう♡
+    </p>
+
+    <a class="btn" href="STRIPE_EARLY">お申し込みはこちら<small>早割 4,500円（1月31日まで）</small></a>
+
+    <p class="sign">
+      ハピ脳®メソッド開発者　蘭野いっこ<br>
+      しあわせの歌唄い　本間桜子
+    </p>
+  </div>
+</section>
+
+<footer>
+  AI×声で2027年 するっと夢を叶える♡　2027年2月13日（土）札幌・旧永山邸<br>
+  花咲きアカデミー　蘭野いっこ
+</footer>
+
+<!-- 下にくっついてくるボタン（スマホ用） -->
+<div class="sticky">
+  <a class="btn" href="STRIPE_EARLY">お申し込みはこちら（早割 4,500円）</a>
+</div>
+
+<script>
+/* ふわっと出てくる動き */
+(function(){
+  var els = document.querySelectorAll('.fade');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(e){ e.classList.add('on') }); return;
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target) } });
+  },{ threshold:.12 });
+  els.forEach(function(e){ io.observe(e) });
+})();
+</script>
+</body>
+</html>
